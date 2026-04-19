@@ -93,60 +93,6 @@ The dataset contains the following features:
 
 ---
 
-## 🚀 How to Run the Project
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/your-username/house-rent-lstm.git
-   ```
-
-2. Navigate to the project directory:
-
-   ```bash
-   cd house-rent-lstm
-   ```
-
-3. Install dependencies:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. Run the notebook:
-
-   ```bash
-   jupyter notebook
-   ```
-
----
-
-## 📁 Project Structure
-
-```
-House-Rent-LSTM/
-│
-├── data/
-│   └── dataset.csv
-│
-├── notebooks/
-│   └── lstm_model.ipynb
-│
-├── src/
-│   └── model.py
-│
-├── models/
-│   └── trained_model.h5
-│
-├── visuals/
-│   └── plots/
-│
-├── requirements.txt
-└── README.md
-```
-
----
-
 ## 📌 Future Improvements
 
 * Compare LSTM with traditional ML models (Linear Regression, Random Forest)
@@ -162,12 +108,6 @@ Contributions are welcome! Feel free to fork the repository and submit a pull re
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License.
-
----
-
 ## 📬 Contact
 
-For any questions or suggestions, feel free to reach out.
+For any questions or suggestions, feel free to reach out. Email ID: sohailzareen279@gmail.com
