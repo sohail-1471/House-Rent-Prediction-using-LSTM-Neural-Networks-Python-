@@ -7,7 +7,7 @@ import seaborn as sns
 import plotly.express as px
 import plotly.graph_objects as go
 
-dataset = pd.read_csv("D:/Data Science/Data Science projects/Machine Learning Projects/Supervised Learning- Classification & Regression/3. House Rent Prediction using LSTM neural network/House_Rent_Dataset.csv")
+dataset = pd.read_csv("House_Rent_Dataset.csv")
 pd.set_option('display.max_columns',None)
 print(dataset.head())
 
